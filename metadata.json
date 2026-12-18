@@ -1,0 +1,6 @@
+{
+  "name": "PraxisPP — Gestión de Prácticas Profesionalizantes",
+  "description": "Sistema integral para digitalizar, registrar y supervisar el cumplimiento diario de horas de Prácticas Profesionalizantes con control estricto por roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
